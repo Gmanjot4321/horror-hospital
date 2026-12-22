@@ -2,7 +2,7 @@
 
 A third-person survival horror game made in Unreal Engine 5 with C++ and Blueprints. It was my final project for CMPT 1267 (Computer Game Development I) at Douglas College, and it was picked as the best in the class.
 
-![Main menu](01-main-menu.jpg)
+![Main menu](screenshots/01-main-menu.jpg)
 
 ## The story
 
@@ -10,7 +10,7 @@ It's the end of a long shift and you just want to go home. The power is out, the
 
 Find the three fuses, get the power back on and escape before the lantern dies.
 
-![The night starts in the operating room](02-opening.jpg)
+![The night starts in the operating room](screenshots/02-opening.jpg)
 
 ## How it plays
 
@@ -18,7 +18,7 @@ Find the three fuses, get the power back on and escape before the lantern dies.
 - **Walking is quiet, sprinting isn't.** You move twice as fast when you sprint, but the noise carries.
 - **The hunt starts at the door.** The hospital is empty until you reach the exit and find the panel has no fuses. After that the fuses appear, the monsters wake up and the music changes.
 
-![Each fuse adds 30 seconds of light](03-fuse-pickup.jpg)
+![Each fuse adds 30 seconds of light](screenshots/03-fuse-pickup.jpg)
 
 ## What's hunting you
 
@@ -28,21 +28,21 @@ Manny is a mannequin. She freezes while your lantern is on her and walks toward 
 
 To decide if she is lit, the game checks three things ten times a second: whether she is in range, whether she is inside the cone you're facing, and whether anything is in the way. The last check uses three line traces, to her head, chest and legs, so a trolley at knee height can't hide her.
 
-![Manny stays still while the light is on her](04-manny.jpg)
+![Manny stays still while the light is on her](screenshots/04-manny.jpg)
 
 ### Whisper
 
 Whisper can't see, but it can hear. It uses AI Perception with hearing as its only sense, plus a Behavior Tree and Blackboard. When you sprint nearby, it turns to face the sound, roars, then rushes to where the noise came from.
 
-![Whisper on the right, with Manny in the doorway](05-whisper.jpg)
+![Whisper on the right, with Manny in the doorway](screenshots/05-whisper.jpg)
 
 ## Menus
 
 | Settings | Pause |
 | --- | --- |
-| ![Settings](06-settings.jpg) | ![Pause menu](07-pause-menu.jpg) |
+| ![Settings](screenshots/06-settings.jpg) | ![Pause menu](screenshots/07-pause-menu.jpg) |
 | **Escaped** | **Died** |
-| ![You escaped](08-you-escaped.jpg) | ![You died](09-you-died.jpg) |
+| ![You escaped](screenshots/08-you-escaped.jpg) | ![You died](screenshots/09-you-died.jpg) |
 
 Your best escape time, number of escapes and number of deaths are saved between sessions and shown on the main menu.
 
